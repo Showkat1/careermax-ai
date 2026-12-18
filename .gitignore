@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.local
+*.db
+.next/
+node_modules/
+
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
