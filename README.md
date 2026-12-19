@@ -83,3 +83,22 @@ ATS compatibility is a curated technical keyword coverage estimate, not an emplo
 - Keeps JD-detected skills first, then adds relevant role scenarios to reach the requested question count.
 - Adds fallback behavior when an AI provider returns an empty response.
 - Adds regression tests for JD context and fallback behavior.
+
+## Streamlit Community Cloud deployment
+
+This repository now includes a native Streamlit interface at `streamlit_app.py`.
+
+1. In Streamlit Community Cloud, create an app from this GitHub repository and the `main` branch.
+2. Set **Main file path** to `streamlit_app.py` (repository root).
+3. Streamlit will install dependencies from the root-level `requirements.txt`.
+4. Optional: add `OPENAI_API_KEY` and/or `GEMINI_API_KEY` in the app's **Settings → Secrets**. Without keys, the app uses its built-in demo/fallback responses.
+5. SQLite is used by default. Streamlit Community Cloud's local filesystem is not durable across all redeployments/restarts, so treat this as an MVP/demo database rather than permanent storage.
+
+Do not select `backend/app/database.py` as the Streamlit main file. It is a database module, not a user interface.
+
+Run locally from the repository root:
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
