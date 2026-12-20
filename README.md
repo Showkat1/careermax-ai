@@ -120,7 +120,10 @@ streamlit run streamlit\_app.py
 ## Hackathon Presentation
 
 - [View Presentation (PDF)](presentations/CareerMax_AI_Hackathon_Pitch.pdf)
-- [Download Editable PowerPoint](presentations/CareerMax_AI_Hackathon_Pitch.pptx)
+
+## High_Level_System_Diagram
+
+https://github.com/Showkat1/careermax-ai/blob/main/docs/CareerMax_AI_High_Level_System_Diagram.md
 
 ## Live Application
 
